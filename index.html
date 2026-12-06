@@ -3,27 +3,99 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Slush - Trabalho Pratico</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="menu.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+        <title>Slush - Trabalho Pratico</title>
 </head>
     <body>
-        <header class="header">
-            <a class="logo" href="/">Slush Nov 18-19, 2026 | Helsinki</a>
-            <nav class="nav">
-            <a href="#">Slush</a>
-            <a href="#">About us</a>
-            <a href="#">Slush365</a>
-            <a href="#">Event Info</a>
-            <button>Platform</button>
-            <button>Buy Tickets</button>
-            </nav>
+
+        <header class="nav">
+            <div class="nav__bar">
+                <img src="/imagens/logo.png" alt="logo">
+
+                <button class="nav__toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><span></span></button>
+
+                <ul class="nav__menu" id="menu">
+
+                <li class="nav__item">
+                    <button class="nav__trigger" aria-expanded="false" aria-controls="dd-slush">
+                    Slush 2026
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg>
+                    </button>
+
+                    <div class="dropdown" id="dd-slush">
+                    <div class="dropdown__col">
+                        <h3 class="dropdown__title">Attendees</h3>
+                        <ul>
+                        <li><a href="#">Speakers</a></li>
+                        <li><a href="#">Startups</a></li>
+                        <li><a href="#">Spinouts</a></li>
+                        <li><a href="#">Investors</a></li>
+                        <li><a href="#">LPs</a></li>
+                        <li><a href="#">Partners</a></li>
+                        <li><a href="#">Media</a></li>
+                        <li><a href="#">Volunteers</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="dropdown__col">
+                        <h3 class="dropdown__title">Slush Week</h3>
+                        <ul>
+                        <li><a href="#">Stage Program</a></li>
+                        <li><a href="#">Side Events</a></li>
+                        <li><a href="#">Guide to Helsinki</a></li>
+                        <li><a href="#">Meetings</a></li>
+                        <li><a href="#">Slush 100</a></li>
+                        <li><a href="#">Afterparty</a></li>
+                        </ul>
+                    </div>
+                    </div>
+                </li>
+
+                <li class="nav__item">
+                    <button class="nav__trigger" aria-expanded="false" aria-controls="dd-about">
+                    Sobre nós
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg>
+                    </button>
+
+                    <div class="dropdown dropdown--small" id="dd-about">
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Newsroom</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Slushtainability</a></li>
+                        <li><a href="#">Slush Impact Report</a></li>
+                    </ul>
+                    </div>
+                </li>
+
+                <li><a class="nav__link" href="#">Slush365</a></li>
+                <li><a class="nav__link" href="#">Event Info</a></li>
+                <li><a class="btn" href="#">Platform</a></li>
+                <li><a class="btn btn--green" href="#">Pre-register</a></li>
+                </ul>
+            </div>
         </header>
 
         <main class="content">
 
             <section class="hero" id="hero">
+                <video autoplay loop muted playsinline>
+                        <source src="/imagens/hero-video.mp4" type="video/mp4">
+                </video>
+
                 <div class="slogan">
-                    <h1>The Planest's Most Founder-Focused Event
-                        And Largest Venture Capital Gathering
+                   <h1>
+                        <span class="line line--left">
+                            <span class="dim">The Planet’s Most</span> <strong>Founder-Focused Event</strong>
+                        </span>
+                        <span class="line line--right">
+                            <span class="dim">and</span> <strong>Largest Venture Capital</strong> <span class="dim">Gathering</span>
+                        </span>
                     </h1>
                 </div>
 
@@ -262,7 +334,7 @@
                             <button class="signup__botao" type="submit">Sign up</button>
                         </div>
                 </form>
-
         </footer>
+        <script src="file.js"></script>
     </body>
 </html>
